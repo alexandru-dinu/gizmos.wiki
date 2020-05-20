@@ -1,4 +1,4 @@
-### miscellaneous fixes
+### fixes
 wireless card not recognized:
 ```bash
 sudo echo "blacklist ideapad_laptop" >> /etc/modprobe.d/blacklist.conf
