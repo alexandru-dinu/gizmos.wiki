@@ -41,8 +41,8 @@
 | go to matching bracket            | `C-S-/`                    | `%`                |
 | move line(s) up                   | `A-up`                     | `ddkP` or `:m<-N>` |
 | move line(s) down                 | `A-down`                   | `ddp` or `:m<+N>`  |
-| go to definition                  | `S-A-d`                    |                    |
-| go back (from definition)         | `S-A-s`                    |                    |
+| go to definition                  | `S-A-d`                    | `C-]` (ctags)      |
+| go back (from definition)         | `S-A-s`                    | `C-t` (ctags)      |
 | peek definition                   | `C-A-g`                    |                    |
 | change all occurrences            | `S-F2`                     | `:%s`              |
 | insert cursor up                  | `C-S-up`                   | visual mode        |
