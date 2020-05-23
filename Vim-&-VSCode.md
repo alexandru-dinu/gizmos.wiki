@@ -34,7 +34,7 @@
 | prepend on multiple lines | | `C-v -> S-i -> <text> -> ESC` |
 | append on multiple lines | | `C-v -> $ -> S-A -> <text> -> ESC` |
 | (replace) copy current word under cursor | | `C-r-w` |
-| record a macro | | `q<letter> -> <actions> -> q (in normal mode)` then `@<letter>` to apply |
+| macro | | `qa -> <actions> -> <normal>q`; `@a` to apply |
 
 ## splits
   - current window:   `:b <N/bufname>`
