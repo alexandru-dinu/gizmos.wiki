@@ -20,7 +20,7 @@
 | insert cursor down                | `C-S-down`                 | visual mode        |
 | sidebar visibility                | `S-A-b`                    | N/A                |
 | open definition to the side       | `S-A-g`                    |                    |
-| split editor up/down/left/right   | `S-A-up/down/left/right`   | (see splits below) |
+| split editor up/down/left/right   | `S-A-up/down/left/right`   | (see [splits](https://github.com/alexandru-dinu/gizmos/wiki/Vim-&-VSCode#splits)) |
 | reveal (in) explorer              | `S-A-e`                    | `F2`               |
 | run shell cmd prompt              |                            | `F3`               |
 | toggle cursorline                 |                            | `F4`               |
