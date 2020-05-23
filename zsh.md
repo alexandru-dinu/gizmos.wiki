@@ -1,5 +1,5 @@
 | motion   |  key(s)  |
-|:---:|:---:|
+|-|-|
 | beginning / end of line  | `C-a` / `C-e`  |
 | forward / backwards one word  | `A-f` / `A-b`  |
 | clear line  | `C-u` |
