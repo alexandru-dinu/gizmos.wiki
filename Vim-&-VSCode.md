@@ -15,7 +15,7 @@
 | go to definition                  | `S-A-d`                    | `C-]` (ctags)      |
 | go back (from definition)         | `S-A-s`                    | `C-t` (ctags)      |
 | peek definition                   | `C-A-g`                    |                    |
-| change all occurrences            | `S-F2`                     | `<leader>s` |
+| change all occurrences            | `S-F2`                     | `<leader>s` (`:%s`) |
 | insert cursor up                  | `C-S-up`                   | visual mode        |
 | insert cursor down                | `C-S-down`                 | visual mode        |
 | sidebar visibility                | `S-A-b`                    | N/A                |
