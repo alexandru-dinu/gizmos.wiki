@@ -20,7 +20,7 @@
 | insert cursor down                | `C-S-down`                 | visual mode        |
 | sidebar visibility                | `S-A-b`                    |                    |
 | open definition to the side       | `S-A-g`                    |                    |
-| split editor up/down/left/right   | `S-A-up/down/left/right`   |                    |
+| split editor up/down/left/right   | `S-A-up/down/left/right`   | (see splits below) |
 | reveal (in) explorer              | `S-A-e`                    | `F2`               |
 | run shell cmd prompt              |                            | `F3`               |
 | toggle cursorline                 |                            | `F4`               |
