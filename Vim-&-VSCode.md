@@ -39,7 +39,9 @@
 ## splits
   - current window:   `:b <N/bufname>`
   - vertical split:   `:vsp | b <N/bufname>`
-  - horizontal split: `:sp | b <N/bufname>`               
+  - horizontal split: `:sp | b <N/bufname>`   
+  - vertical resize: `<leader>9` / `<leader>0`
+  - horizontal resize: `<leader>-` / `<leader>=`            
                           
                           
                           
