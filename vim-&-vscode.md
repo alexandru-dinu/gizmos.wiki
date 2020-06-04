@@ -35,6 +35,7 @@
 | append on multiple lines | | `C-v -> $ -> S-A -> <text> -> ESC` |
 | (replace) copy current word under cursor | | `C-r-w` |
 | macro | | `qa -> <actions> -> <normal>q`; `@a` to apply |
+| LaTeX: suggest citations| | `<C-x><C-o>` |
 
 ## splits
   - current window:   `:b <N/bufname>`
