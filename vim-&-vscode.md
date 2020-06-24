@@ -24,7 +24,6 @@
 | reveal (in) explorer              | `S-A-e`                    | `F2` (NERDTree)    |
 | run make                          |                            | `F3`               |
 | run shell cmd prompt              |                            | `F4`               |
-| toggle cursorline                 |                            | `F4`               |
 | toggle show whitespace            |                            | `F5`               |
 | toggle show cursorline            |                            | `F6`               |
 | toggle spell check                |                            | `<leader>ss`       |
