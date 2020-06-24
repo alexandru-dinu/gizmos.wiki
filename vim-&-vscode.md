@@ -21,10 +21,12 @@
 | sidebar visibility                | `S-A-b`                    | N/A                |
 | open definition to the side       | `S-A-g`                    |                    |
 | split editor up/down/left/right   | `S-A-up/down/left/right`   | (see [splits](https://github.com/alexandru-dinu/gizmos/wiki/Vim-&-VSCode#splits)) |
-| reveal (in) explorer              | `S-A-e`                    | `F2`               |
-| run shell cmd prompt              |                            | `F3`               |
+| reveal (in) explorer              | `S-A-e`                    | `F2` (NERDTree)    |
+| run make                          |                            | `F3`               |
+| run shell cmd prompt              |                            | `F4`               |
 | toggle cursorline                 |                            | `F4`               |
 | toggle show whitespace            |                            | `F5`               |
+| toggle show cursorline            |                            | `F6`               |
 | toggle spell check                |                            | `<leader>ss`       |
 | preview git changes               |                            | `<leader>gs`       |
 | close git changes                 |                            | `<leader>gc`       |
