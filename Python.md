@@ -1,1 +1,4 @@
-_TODO_
+- updating Python
+- `conda` channels
+- `pip` vs `conda` installs
+- updating via different package managers
