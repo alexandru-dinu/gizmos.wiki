@@ -12,8 +12,10 @@
 ## Installation
 
 ### Arch
-- `sudo mhwd -a pci nonfree 0300`
-- verify cuDNN installation: `cat `whereis cudnn.h | awk '{print $2}'` | grep CUDNN_MAJOR -C 2`
+- out-of-the-box: `sudo mhwd -a pci nonfree 0300`
+- list available: `sudo mhwd -l --pci`
+- install specific version: `sudo mhwd -i pci <driver>`
+- verify cuDNN installation: `cat $(whereis cudnn.h | awk '{print $2}') | grep CUDNN_MAJOR -C 2`
 
 ### Debian
 - driver: driver manager
