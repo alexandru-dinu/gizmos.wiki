@@ -15,7 +15,7 @@
 - out-of-the-box: `sudo mhwd -a pci nonfree 0300`
 - list available drivers: `sudo mhwd -l --pci`
 - install specific driver: `sudo mhwd -i pci <driver>`
-- install [CUDA](https://archive.archlinux.org/packages/c/cuda/) + [cuDNN](https://archive.archlinux.org/packages/c/cudnn/) from archive
+- install [CUDA](https://archive.archlinux.org/packages/c/cuda/) + [cuDNN](https://archive.archlinux.org/packages/c/cudnn/)
 - verify cuDNN installation: `cat $(whereis cudnn.h | awk '{print $2}') | grep CUDNN_MAJOR -C 2`
 
 ### Debian
