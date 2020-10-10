@@ -5,7 +5,7 @@ Add the following lines to `/etc/lightdm/lightdm.conf`:
 ```bash
 autologin-enable=true
 autologin-guest=false
-autologin-user=alex
+autologin-user=<user> # change to your user
 autologin-user-timeout=0
 allow-guest=false
 ```
