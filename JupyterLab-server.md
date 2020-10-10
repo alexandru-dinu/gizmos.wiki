@@ -10,6 +10,8 @@ autologin-user-timeout=0
 allow-guest=false
 ```
 
+To disable autologin, comment the lines above.
+
 ## Install service
 ```bash
 sudo ln -sf `realpath start_jupyterlab` /usr/local/bin/
