@@ -21,3 +21,9 @@ sudo systemctl enable sshd
 ```bash
 sudo journalctl -u jupyterlab.service
 ```
+
+---
+
+Be careful with:
+- `nb_conda` and `nb_conda_kernels` - they mess with some default kernels in `~/anaconda3/etc/jupyter`:
+  - `jupyter_config.json` and `jupyter_notebook_config.json`
