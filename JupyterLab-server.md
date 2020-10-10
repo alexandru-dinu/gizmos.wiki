@@ -5,12 +5,6 @@ All operations require the files in [jupyter/jupyterlab-server](https://github.c
 /etc/lightdm/lightdm.conf
 ```
 
-then [use gnome-keyring without X](https://superuser.com/questions/141036/use-of-gnome-keyring-daemon-without-x) by adding these lines to `/etc/pam.d/login`:
-```
-auth     optional  pam_gnome_keyring.so
-session  optional  pam_gnome_keyring.so auto_start
-```
-
 ### install service
 ```bash
 sudo ln -sf `realpath start_jupyterlab` /usr/local/bin/
