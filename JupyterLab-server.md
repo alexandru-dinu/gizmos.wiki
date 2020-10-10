@@ -14,7 +14,7 @@ sudo systemctl enable jupyterlab.service
 
 also enable `sshd`:
 ```bash
-sudo systemctl enable sshd.service
+sudo systemctl enable sshd
 ```
 
 ### view logs
