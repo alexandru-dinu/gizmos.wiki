@@ -12,6 +12,11 @@ sudo ln -sf `realpath jupyterlab.service` /etc/systemd/system/
 sudo systemctl enable jupyterlab.service
 ```
 
+also enable `sshd`:
+```bash
+sudo systemctl enable sshd.service
+```
+
 ### view logs
 ```bash
 sudo journalctl -u jupyterlab.service
