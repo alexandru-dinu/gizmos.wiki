@@ -9,7 +9,6 @@ then [use gnome-keyring without X](https://superuser.com/questions/141036/use-of
 ```
 auth     optional  pam_gnome_keyring.so
 session  optional  pam_gnome_keyring.so auto_start
-
 ```
 
 ### install service
