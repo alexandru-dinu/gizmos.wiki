@@ -1,11 +1,11 @@
+All operations require the files in [jupyter/jupyterlab-server](https://github.com/alexandru-dinu/gizmos/tree/master/jupyter/jupyterlab-server).
+
 ### enable autologin
 ```bash
 /etc/lightdm/lightdm.conf
 ```
 
 ### install service
-
-in [jupyter/jupyterlab-server](https://github.com/alexandru-dinu/gizmos/tree/master/jupyter/jupyterlab-server), do:
 ```bash
 sudo ln -sf `realpath start_jupyterlab` /usr/local/bin/
 sudo ln -sf `realpath jupyterlab.service` /etc/systemd/system/
