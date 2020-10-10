@@ -19,7 +19,7 @@ sudo systemctl enable sshd
 
 ### view logs
 ```bash
-sudo journalctl -u jupyterlab.service
+journalctl -fu jupyterlab.service
 ```
 
 ---
