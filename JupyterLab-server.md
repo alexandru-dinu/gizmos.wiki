@@ -1,8 +1,13 @@
 All operations require the files from [jupyter/jupyterlab-server](https://github.com/alexandru-dinu/gizmos/tree/master/jupyter/jupyterlab-server).
 
 ## Enable autologin
+`/etc/lightdm/lightdm.conf` needs:
 ```bash
-/etc/lightdm/lightdm.conf
+autologin-enable=true
+autologin-guest=false
+autologin-user=alex
+autologin-user-timeout=0
+allow-guest=false
 ```
 
 ## Install service
