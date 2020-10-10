@@ -1,7 +1,7 @@
 All operations require the files from [jupyter/jupyterlab-server](https://github.com/alexandru-dinu/gizmos/tree/master/jupyter/jupyterlab-server).
 
 ## Enable autologin
-`/etc/lightdm/lightdm.conf` needs:
+Add the following lines to `/etc/lightdm/lightdm.conf`:
 ```bash
 autologin-enable=true
 autologin-guest=false
@@ -10,7 +10,7 @@ autologin-user-timeout=0
 allow-guest=false
 ```
 
-To disable autologin, comment the lines above.
+To disable autologin, comment the lines.
 
 ## Install service
 ```bash
