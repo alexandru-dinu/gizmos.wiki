@@ -1,10 +1,18 @@
+## System monitoring
 - [glances](https://nicolargo.github.io/glances/)
 - [gotop](https://github.com/cjbassi/gotop)
 - [iotop](https://linux.die.net/man/1/iotop)
-- [mtr](https://linux.die.net/man/8/mtr)
 - [dstat](https://linux.die.net/man/1/dstat)
-- [meld](https://meldmerge.org/)
-- bless: hex editor
+
+## Networking
 - [aria2](https://aria2.github.io/)
+- [mtr](https://linux.die.net/man/8/mtr)
+
+## Searching
 - [ripgrep](https://github.com/BurntSushi/ripgrep)
 - [ag](https://github.com/ggreer/the_silver_searcher)
+
+## Editors
+- [bless](https://www.thinkpenguin.com/gnu-linux/bless-hex-editor)
+- [meld](https://meldmerge.org/)
+
