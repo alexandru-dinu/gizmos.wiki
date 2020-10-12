@@ -1,4 +1,4 @@
-## System monitoring
+## Monitoring
 - [glances](https://nicolargo.github.io/glances/)
 - [gotop](https://github.com/cjbassi/gotop)
 - [iotop](https://linux.die.net/man/1/iotop)
