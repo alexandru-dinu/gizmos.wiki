@@ -38,7 +38,9 @@
 | macro | | `qa -> <actions> -> <normal>q`; `@a` to apply |
 | _LaTeX:_ suggest citations| | `<C-x><C-o>` |
 
-## splits
+## vim
+- `<leader>` = <kbd>space</kbd>
+- **splits**
   - current window:   `:b <N/bufname>`
   - vertical split:   `:vsp | b <N/bufname>`
   - horizontal split: `:sp | b <N/bufname>`   
