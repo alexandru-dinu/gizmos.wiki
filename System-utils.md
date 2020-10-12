@@ -6,3 +6,5 @@
 - [meld](https://meldmerge.org/)
 - bless: hex editor
 - [aria2](https://aria2.github.io/)
+- [ripgrep](https://github.com/BurntSushi/ripgrep)
+- [ag](https://github.com/ggreer/the_silver_searcher)
