@@ -34,12 +34,10 @@
 | append on multiple lines | | `C-v -> $ -> S-A -> <text> -> ESC` |
 | (replace) copy current word under cursor | | `C-r-w` |
 | macro | | `qa -> <actions> -> <normal>q`; `@a` to apply |
-
-| Behaviour                         | vscode                     | vim                |
-| --------------------------------- | -------------------------- | ------------------ |
 | _Python:_ run selection in interpreter | | `<visual><leader>py` |
 | _Haskell:_ run selection in interpreter| | `<visual><leader>hs` |
 | _LaTeX:_ suggest citations| | `<C-x><C-o>` |
+
 
 ## vim
 - `<leader>` = <kbd>space</kbd>
