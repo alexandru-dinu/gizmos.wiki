@@ -21,11 +21,11 @@
 | sidebar visibility                | `S-A-b`                    | N/A                |
 | open definition to the side       | `S-A-g`                    |                    |
 | split editor up/down/left/right   | `S-A-up/down/left/right`   | (see [splits](https://github.com/alexandru-dinu/gizmos/wiki/Text-editors#vim)) |
-| reveal (in) explorer              | `S-A-e`                    | `F2` (NERDTree)    |
-| run make                          |                            | `F3`               |
-| run shell cmd prompt              |                            | `F4`               |
-| toggle show whitespace            |                            | `F5`               |
-| toggle show cursorline            |                            | `F6`               |
+| reveal (in) explorer              | `S-A-e`                    | <kbd>F2</kbd> (NERDTree)    |
+| run make                          |                            | <kbd>F3</kbd>               |
+| run shell cmd prompt              |                            | <kbd>F4</kbd>               |
+| toggle show whitespace            |                            | <kbd>F5</kbd>          |
+| toggle show cursorline            |                            | <kbd>F6</kbd>              |
 | toggle spell check                |                            | `<leader>ss`       |
 | preview git changes               |                            | `<leader>gs`       |
 | close git changes                 |                            | `<leader>gc`       |
