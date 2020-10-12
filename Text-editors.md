@@ -8,7 +8,7 @@
 | delete from cursor to line end    | `C-S-d`                    | `S-d`              |
 | delete till x                     |                            | `dtx`              |
 | duplicate line(s)                 | `C-d`                      | `yyp`              |
-| fast selection                    | `S`                        | `v`                |
+| fast selection                    | `S`                        | `<visual>`         |
 | go to matching bracket            | `C-S-/`                    | `%`                |
 | move line(s) up                   | `A-up`                     | `ddkP` or `:m<-N>` |
 | move line(s) down                 | `A-down`                   | `ddp` or `:m<+N>`  |
