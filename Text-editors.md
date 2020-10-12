@@ -16,8 +16,8 @@
 | go back (from definition)         | `S-A-s`                    | `C-t` (ctags)      |
 | peek definition                   | `C-A-g`                    |                    |
 | change all occurrences            | `S-F2`                     | `<leader>s` / `:%s` |
-| insert cursor up                  | `C-S-up`                   | visual mode        |
-| insert cursor down                | `C-S-down`                 | visual mode        |
+| insert cursor up                  | `C-S-up`                   | `<visual>`        |
+| insert cursor down                | `C-S-down`                 | `<visual>`        |
 | sidebar visibility                | `S-A-b`                    | N/A                |
 | open definition to the side       | `S-A-g`                    |                    |
 | split editor up/down/left/right   | `S-A-up/down/left/right`   | (see [splits](https://github.com/alexandru-dinu/gizmos/wiki/Text-editors#vim)) |
