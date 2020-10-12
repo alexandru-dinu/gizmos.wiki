@@ -30,12 +30,15 @@
 | preview git changes               |                            | `<leader>gs`       |
 | close git changes                 |                            | `<leader>gc`       |
 | jump to next/prev method          |                            | `]m` / `[m`        |
-| _Python:_ run selection in interpreter | | `<visual><leader>py` |
-| _Haskell:_ run selection in interpreter| | `<visual><leader>hs` |
 | prepend on multiple lines | | `C-v -> S-i -> <text> -> ESC` |
 | append on multiple lines | | `C-v -> $ -> S-A -> <text> -> ESC` |
 | (replace) copy current word under cursor | | `C-r-w` |
 | macro | | `qa -> <actions> -> <normal>q`; `@a` to apply |
+
+| Behaviour                         | vscode                     | vim                |
+| --------------------------------- | -------------------------- | ------------------ |
+| _Python:_ run selection in interpreter | | `<visual><leader>py` |
+| _Haskell:_ run selection in interpreter| | `<visual><leader>hs` |
 | _LaTeX:_ suggest citations| | `<C-x><C-o>` |
 
 ## vim
