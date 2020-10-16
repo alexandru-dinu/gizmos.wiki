@@ -1,3 +1,5 @@
+# JupyterLab server
+
 All operations require the files from [jupyter/jupyterlab-server](https://github.com/alexandru-dinu/gizmos/tree/master/jupyter/jupyterlab-server).
 
 ## Enable autologin
@@ -32,3 +34,7 @@ journalctl -fu jupyterlab.service
 ## Be careful with
 - `nb_conda` and `nb_conda_kernels` python packages
   - they _mess_ with some default kernels in `~/anaconda3/etc/jupyter` (`jupyter_config.json` and `jupyter_notebook_config.json`)
+
+# Resources
+
+- [git-jupyter](https://mg.readthedocs.io/git-jupyter.html)
