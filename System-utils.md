@@ -1,5 +1,6 @@
 ## Monitoring
 - [glances](https://nicolargo.github.io/glances/)
+- [bpytop](https://github.com/aristocratos/bpytop)
 - [gotop](https://github.com/cjbassi/gotop)
 - [iotop](https://linux.die.net/man/1/iotop)
 - [dstat](https://linux.die.net/man/1/dstat)
