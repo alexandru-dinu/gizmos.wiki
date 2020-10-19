@@ -4,6 +4,7 @@
 - [gotop](https://github.com/cjbassi/gotop)
 - [iotop](https://linux.die.net/man/1/iotop)
 - [dstat](https://linux.die.net/man/1/dstat)
+- [ncdu](https://dev.yorhel.nl/ncdu)
 
 ## Networking
 - [aria2](https://aria2.github.io/)
