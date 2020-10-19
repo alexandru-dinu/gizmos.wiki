@@ -9,10 +9,13 @@
 ## Containers
 
 ```bash
-# to see all containers, including those not running
+# list all containers, including those not running
 docker ps -a  
 
-# remove container <id>
+# stop container
+docker stop <id>
+
+# remove container
 docker rm <id>
 
 # remove all containers
@@ -25,19 +28,13 @@ docker ps -q -a | xargs docker rm
 # list all images
 docker images
 
-# delete image <id>
+# delete image
 docker rmi <id>
 ```
 
----
+## Miscellaneous
 
-**clean-up `/var/lib/docker/overlay`**
-```
+```bash
+# clean-up /var/lib/docker/overlay
 docker system prune -a -f
-```
-
-**stop + remove containers**
-```
-docker stop $(docker ps -a -q)
-docker rm $(docker ps -a -q)
 ```
