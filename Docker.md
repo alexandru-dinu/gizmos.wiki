@@ -21,7 +21,7 @@ docker stop <id>
 docker rm <id>
 
 # remove all containers
-docker ps -q -a | xargs docker rm
+docker ps -a -q | xargs docker rm
 ```
 
 ## Images
