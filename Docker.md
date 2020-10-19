@@ -37,6 +37,11 @@ docker rmi <id>
 docker rmi $(docker images -f "dangling=true" -q)
 ```
 
+```bash
+# run container, mount current working directory, get interactive shell 
+docker run -it -v ${PWD}:/src <image> /bin/bash
+```
+
 ## Miscellaneous
 
 ```bash
