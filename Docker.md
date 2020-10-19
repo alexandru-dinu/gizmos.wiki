@@ -32,6 +32,9 @@ docker images
 
 # delete image
 docker rmi <id>
+
+# remove dangling images
+docker rmi $(docker images -f "dangling=true" -q)
 ```
 
 ## Miscellaneous
