@@ -6,9 +6,7 @@
 
 ---
 
-old
-
-**clean-up /var/lib/docker/overlay**
+**clean-up `/var/lib/docker/overlay`**
 ```
 docker system prune -a -f
 ```
