@@ -40,7 +40,7 @@
 
 
 ## vim
-- `<leader>` = <kbd>space</kbd>
+- `<leader>` = <kbd>Space</kbd>
 - **splits**
   - current window:   `:b <N/bufname>`
   - v-split:   `:vsp | b <N/bufname>`
