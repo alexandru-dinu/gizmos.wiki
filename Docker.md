@@ -12,7 +12,7 @@
 
 ```bash
 # list all containers, including those not running
-docker ps -a  
+docker ps -a
 
 # stop container
 docker stop <id>
@@ -38,7 +38,7 @@ docker rmi $(docker images -f "dangling=true" -q)
 ```
 
 ```bash
-# run container, mount current working directory, get interactive shell 
+# run container, mount current working directory, get interactive shell
 docker run -it -v ${PWD}:/src <image> /bin/bash
 ```
 

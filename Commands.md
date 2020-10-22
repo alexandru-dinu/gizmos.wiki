@@ -40,7 +40,7 @@ git reset --soft|--hard <ID>
 git fetch --all
 git rebase origin/master
 ```
-  
+
 **overwrite local changes with remote**
 ```
 git fetch --all
@@ -89,7 +89,7 @@ xprop _NET_WM_PID | cut -d' ' -f3
 
 **GCC flags**
 ```
--Wall -Wextra -Wshadow -Wnon-virtual-dtor -Wold-style-cast 
+-Wall -Wextra -Wshadow -Wnon-virtual-dtor -Wold-style-cast
 -Wcast-align -Wunused -Woverloaded-virtual -Wconversion -Wsign-conversion
 ```
 
