@@ -25,11 +25,11 @@
 
 ## Old (debian)
 
-```bash
-# if there are problems with input, run `sudo apt install xserver-xorg-input-all
-# https://lenovolinux.blogspot.com/2016/05/bumblebee-on-lenovo-t440p-nvidia-gt.html
-# https://gist.github.com/wangruohui/df039f0dc434d6486f5d4d098aa52d07#file-install-nvidia-driver-and-cuda-md
+- If there are problems with input, run `sudo apt install xserver-xorg-input-all`
+- [Bumblebee on Ubuntu 16.04 LTS](https://lenovolinux.blogspot.com/2016/05/bumblebee-on-lenovo-t440p-nvidia-gt.html)
+- [Install NVIDIA Driver and CUDA](https://gist.github.com/wangruohui/df039f0dc434d6486f5d4d098aa52d07)
 
+```bash
 # Adding ppa and installing bumblebee + nvidia-$1
 sudo add-apt-repository ppa:graphics-drivers/ppa
 sudo apt update
