@@ -1,7 +1,9 @@
 # Terminology
 
-- **image** = set of layers
-- **container** = instance of an **image**
+- **layer**: instruction in the image's Dockerfile
+- **image**: built-up from a series of layers
+- **container**: instance of an **image**
+- [Images and layers](https://docs.docker.com/storage/storagedriver/#images-and-layers)
 - starting an image results in a running container (as many as you want, for the same image)
 - **Dockerfile** contains instructions needed to build the image
   - it is then processed by the Docker builder which generates the Docker image
