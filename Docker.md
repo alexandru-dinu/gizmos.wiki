@@ -5,6 +5,7 @@
 - starting an image results in a running container (as many as you want, for the same image)
 - **Dockerfile** contains instructions needed to build the image
   - it is then processed by the Docker builder which generates the Docker image
+- [`RUN` vs `CMD` vs `ENTRYPOINT`](https://goinbigdata.com/docker-run-vs-cmd-vs-entrypoint/)
 
 # Commands
 
