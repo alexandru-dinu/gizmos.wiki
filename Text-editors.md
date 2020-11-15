@@ -30,6 +30,9 @@
 | preview git changes                      |                            | `<leader>gs`                                                                   |
 | close git changes                        |                            | `<leader>gc`                                                                   |
 | jump to next/prev method                 |                            | `]m` / `[m`                                                                    |
+| fold selection                           |                            | `zf`                                                                           |
+| open fold                                |                            | `zo`                                                                           |
+| delete fold                              |                            | `zd`                                                                           |
 | prepend on multiple lines                |                            | `C-v -> S-i -> <text> -> ESC`                                                  |
 | append on multiple lines                 |                            | `C-v -> $ -> S-A -> <text> -> ESC`                                             |
 | (replace) copy current word under cursor |                            | `C-r-w`                                                                        |
