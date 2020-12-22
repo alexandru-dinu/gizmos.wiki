@@ -21,7 +21,7 @@
 | sidebar visibility                       | `S-A-b`                    | N/A                                                                            |
 | open definition to the side              | `S-A-g`                    |                                                                                |
 | split editor up/down/left/right          | `S-A-up/down/left/right`   | (see [splits](https://github.com/alexandru-dinu/gizmos/wiki/Text-editors#vim)) |
-| set PASTE mode                           | N/A                        | <kbd>F1</kbd>                                                       |
+| set `PASTE` mode                           | N/A                        | <kbd>F1</kbd>                                                       |
 | reveal (in) explorer                     | `S-A-e`                    | <kbd>F2</kbd> (NERDTree)                                                       |
 | run make                                 |                            | <kbd>F3</kbd>                                                                  |
 | run shell cmd prompt                     |                            | <kbd>F4</kbd>                                                                  |
