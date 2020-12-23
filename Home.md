@@ -1,1 +1,1 @@
-[![I](https://i.imgur.com/ZAcn5iE.png)](https://i.imgur.com/ZAcn5iE.png)
+Welcome to `gizmos` wiki.
