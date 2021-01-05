@@ -2,6 +2,17 @@
 
 All operations require the files from [jupyter/jupyterlab-server](https://github.com/alexandru-dinu/gizmos/tree/master/jupyter/jupyterlab-server).
 
+## Server config
+In `~/.jupyter/jupyter_server_config.py`:
+```python
+c.ServerApp.certfile = 'cert.pem'
+c.ServerApp.keyfile = 'cert.pem'
+c.ServerApp.ip = '*'
+c.ServerApp.password = '<sha1>'
+c.ServerApp.open_browser = False
+c.ServerApp.port = <port>
+```
+
 ## Enable autologin
 Add the following lines to `/etc/lightdm/lightdm.conf`:
 ```bash
