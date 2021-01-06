@@ -51,6 +51,7 @@
   - h-split: `:sp | b <N/bufname>`
   - v-resize: `<leader>9` / `<leader>0`
   - h-resize: `<leader>-` / `<leader>=`
+- `/<to-replace>` -> `ggn` -> `cgn` -> `<replacement>` -> `.` (to repeat next)
 
 
 
