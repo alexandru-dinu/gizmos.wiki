@@ -30,8 +30,7 @@
 | set `PASTE` mode                         | <kbd>F1</kbd>                                                                  |
 | reveal (in) explorer                     | <kbd>F2</kbd> (NERDTree)                                                       |
 | run make                                 | <kbd>F3</kbd>                                                                  |
-| run shell cmd prompt                     | <kbd>F4</kbd>                                                                  |
-| toggle show whitespace                   | <kbd>F5</kbd>                                                                  |
+| toggle show whitespace                   | <kbd>F4</kbd>                                                                  |
 | toggle spell check                       | `<leader>ss`                                                                   |
 | preview git changes                      | `<leader>gs`                                                                   |
 | close git changes                        | `<leader>gk`                                                                   |
