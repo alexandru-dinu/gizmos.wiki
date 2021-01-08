@@ -1,4 +1,3 @@
-## vim
 - `<leader>` = <kbd>Space</kbd>
 - **splits**
   - current window:   `:b <N/bufname>`
