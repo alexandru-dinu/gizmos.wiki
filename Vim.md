@@ -27,7 +27,7 @@
 | go back (from definition)                | `C-t` (ctags)                                                                  |
 | peek definition                          |                                                                                |
 | change all occurrences                   | `<leader>s` / `:%s`                                                            |
-| split editor up/down/left/right          | (see [splits](https://github.com/alexandru-dinu/gizmos/wiki/Text-editors#vim)) |
+| split editor up/down/left/right          | (see **splits** above)                                                         |
 | set `PASTE` mode                         | <kbd>F1</kbd>                                                                  |
 | reveal (in) explorer                     | <kbd>F2</kbd> (NERDTree)                                                       |
 | run make                                 | <kbd>F3</kbd>                                                                  |
