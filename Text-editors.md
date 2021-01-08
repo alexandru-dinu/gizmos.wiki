@@ -1,3 +1,14 @@
+## vim
+- `<leader>` = <kbd>Space</kbd>
+- **splits**
+  - current window:   `:b <N/bufname>`
+  - v-split:   `:vsp | b <N/bufname>`
+  - h-split: `:sp | b <N/bufname>`
+  - v-resize: `<leader>9` / `<leader>0`
+  - h-resize: `<leader>-` / `<leader>=`
+- `/<to-replace>` -> `ggn` -> `cgn` -> `<replacement>` -> `.` (to repeat next)
+
+
 | Behaviour                                | vscode                     | vim                                                                            |
 | ---------------------------------        | -------------------------- | ------------------                                                             |
 | select all                               | `C-a`                      | `ggVG`                                                                         |
@@ -42,16 +53,6 @@
 | _Haskell:_ run selection in interpreter  |                            | `<visual><leader>hs`                                                           |
 | _LaTeX:_ suggest citations               |                            | `<C-x><C-o>`                                                                   |
 
-
-## vim
-- `<leader>` = <kbd>Space</kbd>
-- **splits**
-  - current window:   `:b <N/bufname>`
-  - v-split:   `:vsp | b <N/bufname>`
-  - h-split: `:sp | b <N/bufname>`
-  - v-resize: `<leader>9` / `<leader>0`
-  - h-resize: `<leader>-` / `<leader>=`
-- `/<to-replace>` -> `ggn` -> `cgn` -> `<replacement>` -> `.` (to repeat next)
 
 
 
